@@ -1,0 +1,2 @@
+customerID,Gender,SeniorCitizen,Contract,MonthlyCharges,TotalCharges,Churn
+0001,Male,0,Month-to-month,70,70,Yes
